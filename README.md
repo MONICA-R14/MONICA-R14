@@ -1,11 +1,10 @@
 
 <div align="center">
 
-
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00ff66?style=for-the-badge&labelColor=0d1117" alt="Learning and building" />
-<img src="https://img.shields.io/badge/DOMAIN-COMPUTER%20SCIENCE-00bfff?style=for-the-badge&labelColor=0d1117" alt="Computer science" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00ff66?style=for-the-badge&labelColor=000000" alt="Learning and building" />
+<img src="https://img.shields.io/badge/DOMAIN-COMPUTER%20SCIENCE-00bfff?style=for-the-badge&labelColor=000000" alt="Computer science" />
 
 <br/><br/>
 
@@ -23,7 +22,7 @@
   <img src="https://komarev.com/ghpvc/?username=MONICA-R14&style=for-the-badge&color=00ff66&label=PROFILE+VIEWS" alt="Profile views" />
 </a>
 <a href="https://github.com/MONICA-R14?tab=followers">
-  <img src="https://img.shields.io/github/followers/MONICA-R14?style=for-the-badge&color=00bfff&labelColor=0d1117" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/followers/MONICA-R14?style=for-the-badge&color=00bfff&labelColor=000000" alt="GitHub followers" />
 </a>
 
 </div>
@@ -34,7 +33,7 @@
 
 <div align="center">
 
-<img src="./assets/developer-player-card.gif" width="100%" alt="Animated developer terminal showing Monica's profile, missions and engineering stack" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=1800&pause=500&color=00FF66&background=000000&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=320&lines=class+Monica%3A;%E3%80%80def+__init__(self)%3A;%E3%80%80%E3%80%80self.name+%3D+%22Monica+Ramasubramanian%22;%E3%80%80%E3%80%80self.education+%3D+%22B.E.+Computer+Science%22;%E3%80%80%E3%80%80self.institute+%3D+%22Madras+Institute+of+Technology%22;%E3%80%80%E3%80%80self.university+%3D+%22Anna+University%22;%E3%80%80%E3%80%80self.role+%3D+%22Student+Developer%22;%E3%80%80%E3%80%80self.status+%3D+%22Learning%2C+Solving%2C+Building%22;%E3%80%80def+current_mission(self)%3A;%E3%80%80%E3%80%80return+%5B%22Mastering+DSA%22%2C+%22Building+Projects%22%2C+%22Exploring+AI%22%5D;%E3%80%80def+execute(self)%3A;%E3%80%80%E3%80%80while+True%3A;%E3%80%80%E3%80%80%E3%80%80self.learn()%3B+self.build()%3B+self.improve()" alt="Animated Python developer player card" />
 
 </div>
 
@@ -86,12 +85,12 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MONICA-R14&show_icons=true&theme=transparent&hide_border=true&title_color=00ff66&icon_color=00bfff&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MONICA-R14&layout=compact&theme=transparent&hide_border=true&title_color=00ff66&text_color=c9d1d9" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MONICA-R14&show_icons=true&theme=dark&bg_color=000000&hide_border=true&title_color=00ff66&icon_color=00bfff&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MONICA-R14&layout=compact&theme=dark&bg_color=000000&hide_border=true&title_color=00ff66&text_color=c9d1d9" alt="Most used languages" />
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=MONICA-R14&theme=dark&hide_border=true&ring=ff9900&fire=ff9900&currStreakLabel=ff9900&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=MONICA-R14&theme=dark&background=000000&hide_border=true&ring=ff9900&fire=ff9900&currStreakLabel=ff9900&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
 
 </div>
 
@@ -105,7 +104,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/MONICA-R14/MONICA-R14/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake (available after the GitHub Actions workflow runs)" />
+<img src="https://raw.githubusercontent.com/MONICA-R14/MONICA-R14/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
 
 </div>
 
@@ -115,7 +114,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=MONICA-R14&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=MONICA-R14&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
 
 </div>
 
@@ -138,7 +137,7 @@
 <div align="center">
 
 <a href="https://github.com/MONICA-R14">
-  <img src="https://img.shields.io/badge/GitHub-MONICA--R14-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-MONICA--R14-000000?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
 
 <!-- Add your LinkedIn and professional email links here when ready. -->
@@ -152,4 +151,3 @@
 <sub>CODE • CURIOSITY • CONSISTENCY</sub>
 
 </div>
-```
