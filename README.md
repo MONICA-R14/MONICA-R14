@@ -1,7 +1,6 @@
 <div align="center">
 
 
-
 <br/>
 
 <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00ff66?style=for-the-badge&labelColor=0d1117" alt="Learning and building" />
@@ -9,7 +8,7 @@
 
 <br/><br/>
 
-# ⚡ DEVELOPER PROFILE:⚡
+# ⚡ DEVELOPER PROFILE: ONLINE ⚡
 
 # MONICA RAMASUBRAMANIAN
 
@@ -32,35 +31,11 @@
 
 ## 🎮 DEVELOPER PLAYER CARD
 
-```python
-class Monica:
-    def __init__(self):
-        self.name = "Monica Ramasubramanian"
-        self.education = "B.E. Computer Science Engineering"
-        self.institute = "Madras Institute of Technology"
-        self.university = "Anna University"
-        self.role = "Student Developer"
-        self.location = "India"
-        self.status = "🟢 Learning, solving & building"
+<div align="center">
 
-    @property
-    def current_missions(self):
-        return [
-            "Mastering Data Structures & Algorithms",
-            "Building practical software projects",
-            "Strengthening core computer science",
-            "Exploring machine learning & AI systems"
-        ]
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2200&pause=700&color=00FF66&center=true&vCenter=true&repeat=true&width=920&height=230&lines=%3E+PLAYER+%3A+MONICA+RAMASUBRAMANIAN;%3E+EDUCATION+%3A+B.E.+COMPUTER+SCIENCE+%7C+MIT+%7C+ANNA+UNIVERSITY;%3E+ROLE+%3A+STUDENT+DEVELOPER;%3E+STATUS+%3A+LEARNING+%2F+SOLVING+%2F+BUILDING;%3E+MISSIONS+%3A+DSA+%7C+SOFTWARE+PROJECTS+%7C+CORE+CS;%3E+STACK+%3A+C%2B%2B+%7C+JAVA+%7C+PYTHON+%7C+REACT+%7C+FASTAPI" alt="Animated developer player card with profile, current missions and technology stack" />
 
-    @property
-    def engineering_stack(self):
-        return {
-            "languages": ["C++", "Java", "Python", "C"],
-            "development": ["React", "Node.js", "FastAPI"],
-            "database": ["MySQL", "MongoDB"],
-            "core": ["OOP", "DBMS", "DSA"]
-        }
-```
+</div>
 
 ---
 
@@ -110,8 +85,8 @@ class Monica:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MONICA-R14&show_icons=true&theme=transparent&hide_border=true&title_color=00ff66&icon_color=00bfff&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MONICA-R14&layout=compact&theme=transparent&hide_border=true&title_color=00ff66&text_color=c9d1d9" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MONICA-R14&show_icons=true&theme=transparent&hide_border=true&title_color=00ff66&icon_color=00bfff&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MONICA-R14&layout=compact&theme=transparent&hide_border=true&title_color=00ff66&text_color=c9d1d9" alt="Most used languages" />
 
 <br/>
 
@@ -125,7 +100,11 @@ class Monica:
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MONICA-R14/MONICA-R14/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" />
+<img src="https://ghchart.rshah.org/00ff66/MONICA-R14" alt="GitHub contribution graph" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/MONICA-R14/MONICA-R14/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake (available after the GitHub Actions workflow runs)" />
 
 </div>
 
