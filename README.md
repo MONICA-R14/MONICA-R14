@@ -96,15 +96,19 @@
 
 ---
 
-## 🐍 CONTRIBUTION MATRIX
+## 🐍 CONTRIBUTION SNAKE GAME
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00ff66/MONICA-R14" alt="GitHub contribution graph" />
+<img src="https://raw.githubusercontent.com/MONICA-R14/MONICA-R14/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake eating GitHub contributions" width="100%" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/MONICA-R14/MONICA-R14/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+<img src="https://img.shields.io/badge/SNAKE-LEVEL%20UP-00ff66?style=for-the-badge&labelColor=000000" />
+
+<br/><br/>
+
+*Every contribution counts. Keep coding. Keep growing.*
 
 </div>
 
