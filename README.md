@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=650&color=00FF66&center=true&vCenter=true&width=760&lines=INITIALIZING+DEVELOPER+PROFILE...;LOADING+PROBLEM+SOLVING+MODULE...;CONNECTING+CODE+%7C+SYSTEMS+%7C+INTELLIGENCE...;READY+TO+BUILD." alt="Animated terminal introduction" />
+
 
 <br/>
 
