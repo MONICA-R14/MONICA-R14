@@ -118,7 +118,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=MONICA-R14&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+<img src="https://img.shields.io/badge/TROPHY%20ROOM-ACHIEVEMENTS%20UNLOCKING-00ff66?style=for-the-badge&labelColor=000000" alt="Trophy room — achievements unlocking" />
 
 </div>
 
