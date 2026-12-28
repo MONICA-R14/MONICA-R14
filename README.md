@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 
@@ -33,7 +34,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2200&pause=700&color=00FF66&center=true&vCenter=true&repeat=true&width=920&height=230&lines=%3E+PLAYER+%3A+MONICA+RAMASUBRAMANIAN;%3E+EDUCATION+%3A+B.E.+COMPUTER+SCIENCE+%7C+MIT+%7C+ANNA+UNIVERSITY;%3E+ROLE+%3A+STUDENT+DEVELOPER;%3E+STATUS+%3A+LEARNING+%2F+SOLVING+%2F+BUILDING;%3E+MISSIONS+%3A+DSA+%7C+SOFTWARE+PROJECTS+%7C+CORE+CS;%3E+STACK+%3A+C%2B%2B+%7C+JAVA+%7C+PYTHON+%7C+REACT+%7C+FASTAPI" alt="Animated developer player card with profile, current missions and technology stack" />
+<img src="./assets/developer-player-card.gif" width="100%" alt="Animated developer terminal showing Monica's profile, missions and engineering stack" />
 
 </div>
 
@@ -151,3 +152,4 @@
 <sub>CODE • CURIOSITY • CONSISTENCY</sub>
 
 </div>
+```
