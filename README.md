@@ -148,7 +148,7 @@
 
 <br/><br/>
 
-### Thanks for visiting my profile!
+### Thanks for visiting my profile //
 
 *Keep learning. Keep building. Keep improving.*
 
