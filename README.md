@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-# ⚡ DEVELOPER PROFILE: ⚡
+# ⚡ DEVELOPER  ⚡
 
 # MONICA RAMASUBRAMANIAN
 
